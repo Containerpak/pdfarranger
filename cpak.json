@@ -4,7 +4,7 @@
   "name": "PDF Arranger",
   "description": "Merge, split, rotate and rearrange PDF documents.",
   "version": "1.13.0",
-  "image": "ghcr.io/containerpak/pdfarranger@sha256:150dd269ff5fc819c05efa2f98165242bfb8e813b3dfefd2ae27812cc4ee7593",
+  "image": "ghcr.io/containerpak/pdfarranger@sha256:824a684d045560cb6f1f78e1574e3f8dca7213f1a94a32fa38a8e57f10b1adc2",
   "binaries": [
     "/usr/bin/pdfarranger"
   ],
